@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="802" height="760" alt="image" src="https://github.com/user-attachments/assets/2ff97f3b-29a1-4a71-8cb9-fe29f32cdfa9" />
 
 
 
@@ -57,6 +58,8 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="797" height="592" alt="image" src="https://github.com/user-attachments/assets/c3b8eacf-8385-494a-9255-d292fffd88ca" />
+
 
 
 # COMMUNICTION DIAGRAM:
@@ -65,6 +68,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="895" height="757" alt="image" src="https://github.com/user-attachments/assets/7af7173b-2849-4dca-9ac7-8f2678242b8d" />
 
 
 
@@ -78,6 +82,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1554" height="1012" alt="image" src="https://github.com/user-attachments/assets/051acbdd-ff58-4fd2-bddc-f9ddc436c1d7" />
 
 
 
@@ -96,6 +101,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="561" height="1062" alt="image" src="https://github.com/user-attachments/assets/df2c3bf1-6e56-40a8-8173-8633749ac3e2" />
 
 
 
@@ -117,6 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="1018" height="796" alt="image" src="https://github.com/user-attachments/assets/beaf63c0-cc14-4422-86e9-805ed5f91896" />
 
 
 
